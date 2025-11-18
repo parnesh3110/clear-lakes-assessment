@@ -32,11 +32,11 @@ npm run dev
 
 A data management application I built for the Clear Lakes Dental SWE Intern position. Users can sign up, log in, and manage entries through a simple interface.
 
-**Live Demo:** [https://clear-lakes-dental-assessment.vercel.app]
+**Live Demo:** https://clear-lakes-assessment.vercel.app/
 
 ## Getting Started
 
-Clone the repo and install dependencies on your terminal:
+Clone the repo and install dependencies from your terminal:
 
 ```bash
 npm install
@@ -76,15 +76,6 @@ SUPABASE_URL = supabase url
 SUPABASE_KEY = supabase api key
 ```
 
-Then create a table called '**entries**' in Supabase with these columns:
-
-- id (uuid, primary key)
-- user_id (uuid, references auth.users)
-- name (text)
-- email (text)
-- message (text)
-- created_at (timestamp)
-
 Run the dev server:
 
 ```bash
@@ -93,7 +84,7 @@ npm run dev
 
 ```
 
-Go to http://localhost:3000 or https://clear-lakes-dental-assessment.vercel.app and you should see the login page.
+Go to http://localhost:3000 or https://clear-lakes-assessment.vercel.app/ and you should see the login page.
 Create a new user and you can see the previously added records by the user.
 You can create a new record and it will be saved to the database.
 
